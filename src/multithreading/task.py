@@ -7,7 +7,7 @@ import time
 import numpy as np
 
 
-def task(size=2_000):
+def task(size=2_000, debug=False):
     """
     fonction qui prend du temps
     """
@@ -19,5 +19,7 @@ def task(size=2_000):
     fin = time.perf_counter()
     temps = fin - début
 
-    print(f"temps: {temps}")
+    if debug:
+        print(f"temps: {temps}")
+
     return temps
