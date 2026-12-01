@@ -52,3 +52,15 @@ Au lieu de lancer des process, on peut aussi lancer des threads
 $ ./src/multithreading/thread.py
 temps total: 1.7289205999998103, moyenne: 0.05402876874999407
 ```
+
+### Thread pool
+
+Et bien sûr, ça marche aussi en pool:
+```bash
+$ ./src/multithreading/thread_pool.py
+temps total: 9.551664174000052, moyenne: 0.037311188179687704
+```
+
+### Conclusion
+
+Les threads vont plus vite ici que les process, mais globalement les pool sont meilleur
