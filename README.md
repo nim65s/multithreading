@@ -32,3 +32,15 @@ temps: 1.8818142270001772
 temps: 1.9063458279997576
 temps total: 2.1201269799994407, moyenne: 0.5300317449998602
 ````
+
+### Sub pool
+
+Plutôt que de perdre du temps à lancer les process un par un, on peut utiliser un pool:
+```bash
+$ ╰─   ❯ ./src/multithreading/sub_pool.py
+task: 0.5423580690001018
+task: 0.5423580690001018
+[…]
+task: 0.4731010470000001
+temps total: 1.3400700170000164, moyenne: 0.04187718803125051
+```
