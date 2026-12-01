@@ -3,7 +3,7 @@ import subprocess
 import time
 
 
-def sub(count=4, debug=True):
+def sub(count=4, debug=False):
     début = time.perf_counter()
 
     process = [subprocess.Popen("./src/multithreading/task.py") for _ in range(count)]
@@ -20,4 +20,4 @@ def sub(count=4, debug=True):
 
 
 if __name__ == "__main__":
-    sub(debug=True)
+    sub(count=32, debug=True)
