@@ -11,8 +11,6 @@ def sub_pool(count=16_000, size=2_000, debug=True):
         for t in executor.map(task, [size] * count):
             if debug:
                 print(f"task: {t}")
-            if debug:
-                print(f"task: {t}")
 
     fin = perf_counter()
 
@@ -25,4 +23,4 @@ def sub_pool(count=16_000, size=2_000, debug=True):
 
 
 if __name__ == "__main__":
-    sub_pool(count=32, debug=True)
+    sub_pool(count=256, debug=True)
