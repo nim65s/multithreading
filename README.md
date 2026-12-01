@@ -17,7 +17,7 @@ Il faut 0.14s pour inverser une matrice carrée de taille 2 000
 
 On peut aussi le lancer directement:
 ```bash
-$ ./src/py_multithreading/task.py
+$ ./src/py_multitask/task.py
 temps: 0.14895070399961696
 ```
 
@@ -25,7 +25,7 @@ temps: 0.14895070399961696
 
 On peut lancer task plusieurs fois dans des sous process:
 ```bash
-$ ./src/py_multithreading/sub.py
+$ ./src/py_multitask/sub.py
 temps: 1.7789775210003427
 temps: 1.870503570999972
 temps: 1.8818142270001772
@@ -37,7 +37,7 @@ temps total: 2.1201269799994407, moyenne: 0.5300317449998602
 
 Plutôt que de perdre du temps à lancer les process un par un, on peut utiliser un pool:
 ```bash
-$ ./src/py_multithreading/sub_pool.py
+$ ./src/py_multitask/sub_pool.py
 task: 0.5423580690001018
 task: 0.5423580690001018
 […]
@@ -49,7 +49,7 @@ temps total: 1.3400700170000164, moyenne: 0.04187718803125051
 
 Au lieu de lancer des process, on peut aussi lancer des threads
 ```bash
-$ ./src/py_multithreading/thread.py
+$ ./src/py_multitask/thread.py
 temps total: 1.7289205999998103, moyenne: 0.05402876874999407
 ```
 
@@ -57,7 +57,7 @@ temps total: 1.7289205999998103, moyenne: 0.05402876874999407
 
 Et bien sûr, ça marche aussi en pool:
 ```bash
-$ ./src/py_multithreading/thread_pool.py
+$ ./src/py_multitask/thread_pool.py
 temps total: 9.551664174000052, moyenne: 0.037311188179687704
 ```
 
@@ -70,8 +70,8 @@ Les threads vont plus vite ici que les process, mais globalement les pool sont m
 ### Web
 
 ```bash
-$ ./src/py_multithreading/async_web.py
+$ ./src/py_multitask/async_web.py
 temps: 20.29312855399985, moyenne: 0.614943289515147
-$ ./src/py_multithreading/async_web.py
+$ ./src/py_multitask/async_web.py
 temps: 17.490687114999673, moyenne: 0.5300208216666568
 ```
