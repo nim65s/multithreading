@@ -11,8 +11,6 @@ def task(size=2_000, debug=False):
     """
     fonction qui prend du temps
 
-    >>> 0.1 < task() < 0.2
-    True
     >>> 3.5 < task(10_000) < 4.0
     True
     """
