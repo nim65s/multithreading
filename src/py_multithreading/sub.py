@@ -6,7 +6,9 @@ import time
 def sub(count=4, debug=False):
     début = time.perf_counter()
 
-    process = [subprocess.Popen("./src/multithreading/task.py") for _ in range(count)]
+    process = [
+        subprocess.Popen("./src/py_multithreading/task.py") for _ in range(count)
+    ]
     for p in process:
         p.wait()
     fin = time.perf_counter()
