@@ -1,3 +1,5 @@
+#!/usr/bin/env python
+
 """
 sous-module de benchmark
 """
@@ -31,6 +33,4 @@ def task(size=2_000, debug=False):
 
 
 if __name__ == "__main__":
-    import doctest
-
-    doctest.testmod()
+    task(debug=True)
