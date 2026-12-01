@@ -2,7 +2,7 @@
 
 Support du cours multithreading pour la promo 2026-2027 SRI de l’UPSSITECH
 
-## Python
+## Python: threads & process
 
 ### Task
 
@@ -64,3 +64,14 @@ temps total: 9.551664174000052, moyenne: 0.037311188179687704
 ### Conclusion
 
 Les threads vont plus vite ici que les process, mais globalement les pool sont meilleur
+
+## Python: async
+
+### Web
+
+```bash
+$ ./src/multithreading/async_web.py
+temps: 20.29312855399985, moyenne: 0.614943289515147
+$ ./src/multithreading/async_web.py
+temps: 17.490687114999673, moyenne: 0.5300208216666568
+```
