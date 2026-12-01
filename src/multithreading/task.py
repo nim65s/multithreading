@@ -11,10 +11,10 @@ def task(size=2_000, debug=False):
     """
     fonction qui prend du temps
 
-    >>> task()
-    0.1464240349996544
-    >>> task(10_000)
-    3.7239977340000223
+    >>> 0.1 < task() < 0.2
+    True
+    >>> 3.5 < task(10_000) < 4.0
+    True
     """
     a = np.random.rand(size, size)
     b = np.random.rand(size)
@@ -28,3 +28,9 @@ def task(size=2_000, debug=False):
         print(f"temps: {temps}")
 
     return temps
+
+
+if __name__ == "__main__":
+    import doctest
+
+    doctest.testmod()
