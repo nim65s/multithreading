@@ -20,7 +20,7 @@ def task(size=2_000, debug=False):
     b = np.random.rand(size)
 
     début = time.perf_counter()
-    x = np.linalg.solve(a, b)  # la vraie partie à mesurer
+    np.linalg.solve(a, b)  # la vraie partie à mesurer
     fin = time.perf_counter()
     temps = fin - début
 
