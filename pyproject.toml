@@ -7,7 +7,9 @@ authors = [
     { name = "Guilhem Saurel", email = "guilhem.saurel@laas.fr" }
 ]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "numpy>=2.2.6",
+]
 
 [project.scripts]
 multithreading = "multithreading:main"
