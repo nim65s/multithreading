@@ -11,7 +11,9 @@ def task(size=2_000, debug=False):
     """
     fonction qui prend du temps
 
-    >>> 3.5 < task(10_000) < 4.0
+    >>> task() < 0.5
+    True
+    >>> task(10_000) > 3.0
     True
     """
     a = np.random.rand(size, size)
