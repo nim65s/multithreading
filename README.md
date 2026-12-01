@@ -37,10 +37,18 @@ temps total: 2.1201269799994407, moyenne: 0.5300317449998602
 
 Plutôt que de perdre du temps à lancer les process un par un, on peut utiliser un pool:
 ```bash
-$ ╰─   ❯ ./src/multithreading/sub_pool.py
+$ ./src/multithreading/sub_pool.py
 task: 0.5423580690001018
 task: 0.5423580690001018
 […]
 task: 0.4731010470000001
 temps total: 1.3400700170000164, moyenne: 0.04187718803125051
+```
+
+### Threads
+
+Au lieu de lancer des process, on peut aussi lancer des threads
+```bash
+$ ./src/multithreading/thread.py
+temps total: 1.7289205999998103, moyenne: 0.05402876874999407
 ```
